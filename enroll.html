@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Table</title>
+
+    <script type="text/javascript" src="myscript.js"> </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 40px;
+        }
+
+        .table-container {
+            width: 80%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #e6f2ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="table-container">
+        <h2 align="center">Course Details</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email ID</th>
+                    <th>Course Name</th>
+                   
+                </tr>
+            </thead>
+
+            <tbody id="enrolltable">
+                <!-- Empty body for client-side data -->
+            </tbody>
+        </table>
+    </div>
+    <script type="text/javascript">window.onload = function () {
+            showEnrolledStudents();
+        };  
+    </script>
+
+</body>
+
+</html>
